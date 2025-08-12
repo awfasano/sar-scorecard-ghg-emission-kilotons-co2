@@ -4,13 +4,13 @@ This repository contains data, processing scripts, and outputs for the SAR Score
 
 
 1. Data/
-   └── Raw datasets for CO₂ emissions (likely in CSV or similar format)
+   └── Raw datasets for CO₂ emissions
 
 2. Programs/
    └── Scripts and notebooks to process raw data into meaningful metrics and visuals
 
 3. Output/GHG/
-   └── Generated charts, tables, and derived data files (e.g., processed indicators)
+   └── Generated tables, and derived data files (e.g., processed indicators)
 
 4. Indicators/
-   └── Derived metrics and indicators ready for integration into a scorecard framework
+   └── Derived metrics and indicators ready for integration into the scorecard framework
